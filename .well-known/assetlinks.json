@@ -1,1 +1,1 @@
-[]
+[{"relation":["delegate_permission/common.handle_all_urls"],"target":{"namespace":"android_app","package_name":"io.github.sathitthon.krukui","sha256_cert_fingerprints":["82:E0:76:41:A2:E0:F7:1C:E2:E9:35:66:CC:7A:81:6B:F8:60:84:66:B2:C5:C1:45:09:C0:CF:9A:0B:0E:CF:73","AD:1D:73:27:18:D9:90:AE:FF:DE:BC:F8:A2:4C:CD:B2:30:9B:13:7C:BD:DC:56:BB:62:12:61:45:6B:A2:45:9D"]}}]
